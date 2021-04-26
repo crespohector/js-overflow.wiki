@@ -8,7 +8,7 @@ JS Overflow is a clone of stackoverflow.com that focuses on the topics of JavaSc
 
 List of features needed for the minimum viable product, MVP
 
-## [Data Schema](https://github.com/crespohector/js-overflow/wiki/Database-Schema)
+## [Database Schema](https://github.com/crespohector/js-overflow/wiki/Database-Schema)
 
 Schema of the PostgreSQL database
 
