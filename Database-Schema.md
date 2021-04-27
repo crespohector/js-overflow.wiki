@@ -34,9 +34,11 @@
 |--------------|-----------|-----------------------|
 | id           | Integer   | Not Null, Primary Key |
 | comment      | text      | Not Null              |
-| questions_id | Integer   | Not Null, Foeign Key  |
+| questions_id | Integer   | Not Null, Foreign Key |
+| user_id      | Integer   | Not Null, Foreign Key |
 | created_at   | dateTime  | Not Null              |
 | update_at    | dateTime  | Not Null              |
 
 
 * `questions_id` references `questions` table
+* `user_id` references `users` table
